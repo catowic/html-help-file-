@@ -1,0 +1,99 @@
+
+
+
+! basıp tab atarsak direkt body ve head taglarımız oluşur
+
+<!-- ## --> kodu etkilemeyen bir yazı bırakmayı sağlar
+
+
+<head> tagı web sitesinin kafası yanı icon yazı gibi şeyleri ayarlamak için kullanılır komutları
+
+    <title> sayfanın başlıgını ayarlamak için kullanılır
+
+    <link rel="stylesheet" href="##.css"> o sayfayı etkileyecek css dosyasını belirtmemizi sağlar
+
+    <link rel="icon" type="image/(jpg,png,ico vs. olabilir)" href="##"> web sitemize favicon veya site iconu eklememizi sağlarf
+
+
+
+<body> direkt gövde yani ana web sitesi ile etkileşime girmemize izin verir
+
+    <h1,2,3,4,5,6> tagları yazının boyutunu ayarlamak için kullanılır
+
+    <p> paragraf yazmak için kullanılır 
+
+    <br> linereak yapmayı sağlar
+
+    <hr> düz bir çizgi ile ayrılmasını sağlar
+
+    <pre> önceden ayarlanmış paragrafları yazmak için kullanılır
+
+    -------------------------
+
+    <b> bold yazı biçimi için 
+
+    <i> italic yazı tarzı için 
+
+    <u> underline textler için 
+
+    <del> üstü çizilmiş yazılar için 
+
+    <big> büyük yazılar için 
+
+    <small> küçük yazılar için 
+
+    <sub> küçük alt yazılar için 
+
+    <sup> küçük üst yazılar için 
+
+    <tt> monospaced için 
+
+    <mark> yazıları highlight yapmak için 
+
+    ------------------------
+
+    <a href="##"> a tagları hyperlink yani tıklandıgında bir yere yönlendiren textlere denir 
+    -hreften sonra web sitesi veya direkt dosyası yazılabilir
+
+    <a target="_blank"> web sitesi veya açılacak şeyin başka bir sekmede açılmasını sağlar
+
+    -------------------------
+
+    <img src="##"> src den sonra yazılan kaynaktaki görseli sayfada gösterir
+
+    <img src="##" height="##"> height değişkeni görselin boyutunu ayarlar yükseklik için height gemişlik içinn width kullanılır birini yazsanız bile öbürü otomatik ayarlanır
+
+    --------------------------
+
+    <audio> web sayfamıza müzik veya ses dosyası eklememize izin verir
+
+        <source src="##"> dosyanın kaynagını belirtir
+
+        <audio autoplay> şarkı sayfa yüklenince otomatik başlar
+
+        <audio controls> şarkıyı kontrol etmemize izin verir 
+
+        <audio muted> ilk açıldıgında sessiz halde başlamasını sağlar
+
+        <audio loop> şarkı bittikten sonra otomatik olarak yeniden başlamasını sağlar
+    
+    ---------------------------
+
+    <video> web sayfamıza videolar eklememizi sağlar
+
+        <video src="##"> videonun kaynagını belitmemizi sağlar
+
+        <video heigth="##"> videonun uzunlugunu ayarlamızı sağlar
+
+        <video autoplay> videonun otomatik başlamasını sağlar
+
+        <video muted> videonun sessizde başlamasını sağlar
+
+        <video controls> videonun control edilmesini sağlar
+
+        <video loop> videonun otomatik looplanmasını sağlar
+
+
+
+
+
